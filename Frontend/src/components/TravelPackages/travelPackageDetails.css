@@ -1,0 +1,94 @@
+.container.travel-package-details {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #1e1e1e;
+    color: #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    font-family: 'Arial', sans-serif;
+}
+
+.package-card {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.package-card-image {
+    flex: 1 1 60%;
+    max-width: 600px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.package-card-content {
+    flex: 1 1 40%;
+    padding: 20px;
+}
+
+.package-card-content h1 {
+    margin-top: 0;
+    color: #ff6600;
+    font-size: 2em;
+}
+
+.package-info p {
+    margin: 8px 0;
+}
+
+.package-description {
+    margin-top: 20px;
+}
+
+.package-description h2 {
+    color: #ff6600;
+    margin-bottom: 10px;
+}
+
+.booking-button {
+    background-color: #28a745;
+    color: #fff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+.booking-button:hover {
+    background-color: #218838;
+}
+
+.back-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-link a {
+    color: #ff6600;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: color 0.3s;
+}
+
+.back-link a:hover {
+    color: #e65c00;
+}
+
+.status-message {
+    text-align: center;
+    font-size: 1.2em;
+    color: #ff6600;
+    margin-top: 40px;
+}
+
+.status-message.error {
+    color: #ff3333;
+}

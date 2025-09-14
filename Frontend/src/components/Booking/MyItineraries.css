@@ -1,0 +1,97 @@
+.itineraries-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #1e1e1e;
+    color: #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    font-family: 'Arial', sans-serif;
+}
+
+.itineraries-container h1 {
+    text-align: center;
+    color: #ff6600;
+    margin-bottom: 20px;
+}
+
+.itinerary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.itinerary-card {
+    background-color: #2a2a2a;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.itinerary-card:hover {
+    transform: translateY(-5px);
+}
+
+.itinerary-card h2 {
+    margin-top: 0;
+    color: #ff6600;
+}
+
+.itinerary-details {
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    border-radius: 4px;
+    padding: 10px;
+    margin-top: 10px;
+    overflow-x: auto;
+    font-family: monospace;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.export-button {
+    background-color: #4a90e2;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+    align-self: center;
+}
+
+.export-button:hover {
+    background-color: #3a78c2;
+}
+
+.back-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-link a {
+    color: #ff6600;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: color 0.3s;
+}
+
+.back-link a:hover {
+    color: #e65c00;
+}
+
+.status-message {
+    text-align: center;
+    font-size: 1.2em;
+    color: #ff6600;
+    margin-top: 40px;
+}
+
+.status-message.error {
+    color: #ff3333;
+}

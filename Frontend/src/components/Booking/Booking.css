@@ -1,0 +1,97 @@
+.booking-list-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #1e1e1e;
+    color: #ddd;
+    border-radius: 8px;
+}
+
+.booking-list-container h1 {
+    text-align: center;
+    color: #ff6600;
+}
+
+.booking-card {
+    background-color: #2a2a2a;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+.booking-card:hover {
+    transform: translateY(-5px);
+}
+
+.booking-card h2 {
+    margin-top: 0;
+    color: #ff6600;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9em;
+    color: #fff;
+}
+
+.status-pending {
+    background-color: #f0ad4e;
+}
+
+.status-confirmed {
+    background-color: #5cb85c;
+}
+
+.status-cancelled {
+    background-color: #d9534f;
+}
+
+.status-unknown {
+    background-color: #999;
+}
+
+.confirm-button {
+    background-color: #4a90e2;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.confirm-button:hover {
+    background-color: #3a78c2;
+}
+
+.itinerary-button {
+    background-color: #50c878;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.itinerary-button:hover {
+    background-color: #43b16b;
+}
+
+.status-message {
+    text-align: center;
+    font-size: 1.2em;
+    color: #ff6600;
+    margin-top: 40px;
+}
+
+.status-message.error {
+    color: #ff3333;
+}
